@@ -3,7 +3,7 @@
 
 # Contributor's Guide
 
-- Fork repo and clone in local
+- [Fork](https://github.com/ranaaditya/groovy2kts/fork) repo and clone in local
 - Branch out <feature_name>
 - Add your code
 - Test your code against build scripts
